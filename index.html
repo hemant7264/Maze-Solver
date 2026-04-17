@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maze Solver: A* vs BFS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Maze Solver 🧩 (A* vs BFS)</h1>
+
+  <div class="controls">
+    <button id="generateBtn">Generate Maze</button>
+    <button id="bfsBtn">Run BFS</button>
+    <button id="astarBtn">Run A*</button>
+    <button id="resetBtn">Reset</button>
+  </div>
+
+  <div class="main-content">
+    <div id="maze"></div>
+
+    <div class="stats-container">
+      <div class="stats-box">
+        <h2>BFS 📊</h2>
+        <p>Time: <span id="bfs-time">-</span> ms</p>
+        <p>Nodes Visited: <span id="bfs-nodes">-</span></p>
+        <p>Path Length: <span id="bfs-path">-</span></p>
+      </div>
+      <div class="stats-box">
+        <h2>A* 📊</h2>
+        <p>Time: <span id="astar-time">-</span> ms</p>
+        <p>Nodes Visited: <span id="astar-nodes">-</span></p>
+        <p>Path Length: <span id="astar-path">-</span></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
